@@ -1,0 +1,13 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "phrase-localization",
+  "version": "0.1.0",
+  "description": "Work with Phrase Strings and Phrase TMS from Kiro: push new strings, pull translations and check job status.",
+  "author": {
+    "name": "Phrase",
+    "url": "https://phrase.com"
+  },
+  "homepage": "https://developers.phrase.com/en/mcp-server",
+  "repository": "https://github.com/phrase/phrase-mcp-registry",
+  "keywords": ["phrase", "localization", "translation", "i18n", "strings", "tms", "mcp"]
+}
