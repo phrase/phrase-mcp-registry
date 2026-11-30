@@ -6,6 +6,7 @@
   },
   "homepage": "https://developers.phrase.com/en/mcp-server",
   "repository": "https://github.com/phrase/phrase-mcp-registry",
+  "license": "MIT",
   "logo": "assets/logo.png",
   "keywords": ["phrase", "mcp", "localization", "translation", "terminology"]
 }

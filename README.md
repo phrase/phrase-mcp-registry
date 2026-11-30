@@ -66,3 +66,10 @@ to use the right region, start read-only, pull before push and confirm before bu
 ## Documentation
 
 [developers.phrase.com/en/mcp-server](https://developers.phrase.com/en/mcp-server)
+
+## License and trademarks
+
+The files in this repository are licensed under the [MIT License](LICENSE). The Phrase name and
+logo (including `assets/logo.png`) are not. They are trademarks of Phrase and may be used only to
+refer to Phrase and its products, or as Phrase permits in writing. Use of the Phrase MCP server and
+other Phrase products is governed by the Phrase Terms of Service.
